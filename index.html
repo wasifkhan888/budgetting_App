@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="top-grid">
+      <section class="card">
+        <h2>Budget</h2>
+        <input type="number" id="budgetInput" placeholder="Enter Total Amount" />
+        <button id="setBudgetBtn" class="btn-primary">Set Budget</button>
+      </section>
+
+      <section class="card">
+        <h2>Expenses</h2>
+        <input type="text" id="expenseTitle" placeholder="Enter Title of Product" />
+        <input type="number" id="expenseCost" placeholder="Enter Cost of Product" />
+        <button id="addExpenseBtn" class="btn-primary">Check Amount</button>
+      </section>
+    </div>
+
+    <section class="summary">
+      <div class="summary-item">
+        <h3>Total Budget</h3>
+        <p id="totalBudget">0</p>
+      </div>
+      <div class="summary-item">
+        <h3>Expenses</h3>
+        <p id="totalExpenses">0</p>
+      </div>
+      <div class="summary-item">
+        <h3>Balance</h3>
+        <p id="balance">0</p>
+      </div>
+    </section>
+
+    <section class="card list-card">
+      <h2>Expense List</h2>
+      <ul id="expenseList" class="expense-list"></ul>
+      <p id="emptyMsg" class="empty-msg">No expenses yet.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
